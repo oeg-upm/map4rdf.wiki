@@ -17,16 +17,16 @@ You should make sure to have the following installed on your computer before sta
 === Using git in a command line mode ===
 The Map4RDF source code can be obtained with the following command:
 
-<pre>git clone git@github.com:Fransiro/map4rdf.git</pre>
+<pre>git clone git@github.com:oeg-upm/map4rdf.git</pre>
 
 To download a branch:
 
-<pre>git clone -b <branch name> git@github.com:Fransiro/map4rdf.git</pre>
+<pre>git clone -b <branch name> git@github.com:oeg-upm/map4rdf.git</pre>
 
-For example: git clone -b master git@github.com:Fransiro/map4rdf.git
+For example: git clone -b master git@github.com:oeg-upm/map4rdf.git
 
 === Using the GitHub Website ===
-Go to: [https://github.com/Fransiro/map4rdf https://github.com/Fransiro/map4rdf] <br>
+Go to: [https://github.com/oeg-upm/map4rdf https://github.com/oeg-upm/map4rdf] <br>
 Select a branch (Recommended master).  <br>
 Download it (click in a "Download Zip" button).<br>
 <br>
@@ -413,7 +413,7 @@ If facets.automatic = true , the application search in endpoint the facetPredica
 
 Example image of this facets ttl file with facets.automatic=false (Browser language is spanish (@es)):
 
-[[https://github.com/Fransiro/map4rdf/wiki/images/complex_facets-ttl.png|Visualization of complex facets.ttl file.]]
+[[https://github.com/oeg-upm/map4rdf/wiki/images/complex_facets-ttl.png|Visualization of complex facets.ttl file.]]
 
 
 === Map Configuration ===
