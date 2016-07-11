@@ -34,7 +34,7 @@ Download it (click in a "Download Zip" button).<br>
 == Map4RDF installation ==
 === Compile Map4RDF ===
 Open a command line window in the Map4RDF download folder.
-Execute: <pre>mvn install</pre>
+Execute: <pre>mvn clean install</pre>
 If there are no errors during compilation, you can continue.
 
 
@@ -59,11 +59,26 @@ There are plenty of properties that can be configured in order to have a Map4RDF
 
 
 === configuration.properties ===
+Map4RDF have the option to add different instances in the same web application, the file that include this instances is the next:
+
 The '''configuration.properties''' file for Map4RDF is located at the following folder:
 
 <nowiki><tomcat-folder>/webapps/<map4RDF folder>/WEB-INF/</nowiki>
 
 
+This file include a each instance. Example of file:
+
+<pre>
+geolinkeddata=geolinkeddata.properties
+
+aemet=aemet.properties
+
+crtm=crtm.properties
+</pre>
+
+The structure is the next: "ID=FILE".
+- The ID is the identifier for this instance you can access directly visiting the next URL: <Map4RDF URL>?configuration=ID
+- The file are in \"<nowiki><tomcat-folder>/webapps/<map4RDF folder>/WEB-INF/configurations/</nowiki>\" folder.
 The file include the following parameters:
 
 {|
