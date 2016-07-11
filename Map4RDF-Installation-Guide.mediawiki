@@ -66,7 +66,7 @@ The '''configuration.properties''' file for Map4RDF is located at the following 
 <nowiki><tomcat-folder>/webapps/<map4RDF folder>/WEB-INF/</nowiki>
 
 
-This file include a each instance. Example of file:
+This file include the different instances of Map4RDF. Each line is a different instance. Example of file:
 
 <pre>
 geolinkeddata=geolinkeddata.properties
@@ -77,8 +77,11 @@ crtm=crtm.properties
 </pre>
 
 The structure is the next: "ID=FILE".
+<br>
 - The ID is the identifier for this instance you can access directly visiting the next URL: <Map4RDF URL>?configuration=ID
+<br>
 - The file are in \"<nowiki><tomcat-folder>/webapps/<map4RDF folder>/WEB-INF/configurations/</nowiki>\" folder.
+<br>
 The file include the following parameters:
 
 {|
