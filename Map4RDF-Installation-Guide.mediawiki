@@ -78,9 +78,9 @@ crtm=crtm.properties
 
 The structure is the next: "ID=FILE".
 <br>
-- The ID is the identifier for this instance you can access directly visiting the next URL: <Map4RDF URL>?configuration=ID
+- The ID is the identifier for this instance you can access directly visiting the next URL: <nowiki><Map4RDF URL>?configuration=ID<nowiki>
 <br>
-- The file are in \"<nowiki><tomcat-folder>/webapps/<map4RDF folder>/WEB-INF/configurations/</nowiki>\" folder.
+- The file are in "<nowiki><tomcat-folder>/webapps/<map4RDF folder>/WEB-INF/configurations/</nowiki>" folder.
 <br>
 The file include the following parameters:
 
