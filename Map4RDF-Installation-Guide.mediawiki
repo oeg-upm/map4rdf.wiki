@@ -208,46 +208,31 @@ The following widgets are currently available:
 
 If you want not to use additional info put in configuration.properties this parameter: “additional_info= “ (Space after parameter). <br>
 
-Example: additional_info=bikes.properties;other.properties
+Example: additional_info=bikes.properties;other.properties <br>
+See  Additional Info Files section for more information.
 |-
 | spherical_maps
 | This property is for spherical_mercator=true
-
 In this property you specify the files to include into application. Each file is a one map. <br>
-
 Single Map Configuration will be seen later. <br>
-
 The specific files need found in /WEB-INF/maps/spherical_maps/ <br>
-
 Example: <br>
-
 spherical_maps=openstreet.properties;google_normal.properties <br>
-
 In this example these files exists: <br>
-
 WEB-INF/maps/spherical_maps/openstreet.properties <br>
-
 WEB-INF/maps/spherical_maps/google_normal.properties <br>
-
 |-
 | flat_maps
 | This property is for spherical_mercator=false <br>
-
 In this property you specify the files to include into application. Each file is a one map. <br>
-
 Single Map Configuration will be seen later. <br>
-
 The specific files need found in /WEB-INF/ maps/flat_maps/ <br>
-
 Example:<br>
-
 flat_maps=idee_todas.properties;cartociudad_todas.properties<br>
-
 In this example these files exists:<br>
-
 WEB-INF/maps/flat_maps/idee_todas.properties<br>
-
 WEB-INF/maps/flat_maps/cartociudad_todas.properties<br>
+|}
 === Additional Info Files ===
 Additional info files are used to provide very specific types of visualisations for some specific types of information that we may want to present in a Map4RDF installation.
 
