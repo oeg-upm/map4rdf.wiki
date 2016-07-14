@@ -6,7 +6,7 @@ This guide explain how to develop Map4RDF on eclipse.
 2. [Install GWT plugin](#installGWT)
 3. [Import the project](#importProject)  
 4. [Run GWT developer server](#runGWT)
-5. [Implements and use your own geometry model](#version)  
+5. [Implements and use your own geometry model](#impMap4rdfDao)  
 
 ## Install Eclipse. <a name="installEclipse"></a>  
 The firts step is install eclipse.  
@@ -41,18 +41,22 @@ If you use your own geometry model and it is not available on Map4RDF, you can i
 1. Implements Map4rdfDao:  
   On package "es.upm.fi.dia.oeg.map4rdf.server.dao.impl" create a new class that implements es.upm.fi.dia.oeg.map4rdf.server.dao.impl.Map4rdfDao  
   Dao implementation example:
-> public class MyOwnDaoImpl implements es.upm.fi.dia.oeg.map4rdf.server.dao.Map4rdfDao{  
->   //TODO: implements all methods (Inherited from the parent)  
-> }  
+  ~~~
+public class MyOwnDaoImpl implements es.upm.fi.dia.oeg.map4rdf.server.dao.Map4rdfDao{  
+    //TODO: implements all methods (Inherited from the parent)  
+}  
+  ~~~
   
   (you need to know Java and how to use Jena Library for SparQL Queries).
 
 
 2. Edit es.upm.fi.dia.oeg.map4rdf.server.conf.Constants  
 Add new enum to GeometryModel (for example):    
-> ...  
-> GeometryModel { MY_OWN_ONT, others_models};  
-> ...
+  ~~~
+...  
+GeometryModel { MY_OWN_ONT, others_models};  
+...  
+  ~~~  
 
 3. Edit es.upm.fi.dia.oeg.map4rdf.server.inject.BrowserModule  
 Add to the switch a new case (for example):  
