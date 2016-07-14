@@ -47,7 +47,7 @@ Add new enum to GeometryModel (for example):
 > GeometryModel { MY_OWN_ONT, others_models};  
 > ...
 
-3. Edit es.upm.fi.dia.oeg.map4rdf.server.inject.BrowserModule
+3. Edit es.upm.fi.dia.oeg.map4rdf.server.inject.BrowserModule  
 Add to the switch a new case (for example):  
 > ...  
 > case MY_OWN_ONT:   
@@ -56,7 +56,7 @@ Add to the switch a new case (for example):
   
   (Remember use the enum created on step 2 and the class created on step 1).
 
-4. Edit configuration properties file.
+4. Edit configuration properties file.  
    Edit the instance of configuration that you want to change and change the "geometry.model" parameter to the enum created on step 2. If you use other endpoint remember to change endpoint.url.generic or endpoint.url.geosparql parameters.
 Example:
 > ...
