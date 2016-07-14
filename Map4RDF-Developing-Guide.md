@@ -1,20 +1,27 @@
 # Developing guide.
 This guide explain how to develop Map4RDF on eclipse.
 
-## Install Eclipse.
+# Table of Contents
+1. [Install Eclipse](#installEclipse)
+2. [Install GWT plugin](#installGWT)
+3. [Import the project](#importProject)  
+4. [Run GWT developer server](#runGWT)
+5. [Implements and use your own geometry model](#version)  
+
+## Install Eclipse. <a name="installEclipse"></a>  
 The firts step is install eclipse.  
 Download from: http://www.eclipse.org/downloads/  
 Follow the next installation manual and install it: https://wiki.eclipse.org/Eclipse/Installation  
 
-## Install GWT Plugin
+## Install GWT Plugin. <a name="installGWT"></a>  
 Install GWT Plugin on Eclipse.  
 See Install Plugin section of the next page: http://www.gwtproject.org/usingeclipse.html
 
-## Import the project.  
+## Import the project.<a name="importProject"></a>  
 Go to "File" -> "Import" in the open window select "Maven" and click on "Existing Maven Project", on next step choose the root directory (where the pom.xml of map4rdf  is located) and click finish.  
 The project is imported.  
 
-## Run GWT developer server.
+## Run GWT developer server.<a name="runGWT"></a>  
 In this section will explain how to run the web application for developing it.  
 Navigate on project explorer "src" -> "main" -> "webapp" do right click on indexDevelopment.jsp and click on "Run as" -> "Run Configurations".   
 In the open window do right click on "Web Application" -> "New".  
@@ -28,7 +35,7 @@ On the same tab, in "VW Arguments" put:
 
 Them click on "Run" and you have your run configurations finished for developing Map4RDF.
 
-## Use your own geometry model.
+## Implements and use your own geometry model.<a name="impMap4rdfDao"></a>  
 If you use your own geometry model and it is not available on Map4RDF, you can implement it easily.  
 
 1. Implements Map4rdfDao:  
