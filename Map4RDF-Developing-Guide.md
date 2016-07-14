@@ -42,9 +42,9 @@ If you use your own geometry model and it is not available on Map4RDF, you can i
   On package "es.upm.fi.dia.oeg.map4rdf.server.dao.impl" create a new class that implements es.upm.fi.dia.oeg.map4rdf.server.dao.impl.Map4rdfDao  
   Dao implementation example:
   ~~~
-public class MyOwnDaoImpl implements es.upm.fi.dia.oeg.map4rdf.server.dao.Map4rdfDao{  
-    //TODO: implements all methods (Inherited from the parent)  
-}  
+  public class MyOwnDaoImpl implements es.upm.fi.dia.oeg.map4rdf.server.dao.Map4rdfDao{  
+      //TODO: implements all methods (Inherited from the parent)  
+  }  
   ~~~
   
   (you need to know Java and how to use Jena Library for SparQL Queries).
@@ -53,18 +53,18 @@ public class MyOwnDaoImpl implements es.upm.fi.dia.oeg.map4rdf.server.dao.Map4rd
 2. Edit es.upm.fi.dia.oeg.map4rdf.server.conf.Constants  
 Add new enum to GeometryModel (for example):    
   ~~~
-...  
-GeometryModel { MY_OWN_ONT, others_models};  
-...  
+  ...  
+  GeometryModel { MY_OWN_ONT, others_models};  
+  ...  
   ~~~  
 
 3. Edit es.upm.fi.dia.oeg.map4rdf.server.inject.BrowserModule  
 Add to the switch a new case (for example):  
   ~~~ 
-...  
-case MY_OWN_ONT:   
-    return new MyOwnDaoImpl(endpointUri);  
-...  
+  ...  
+  case MY_OWN_ONT:   
+      return new MyOwnDaoImpl(endpointUri);  
+  ...  
   ~~~  
   (Remember use the enum created on step 2 and the class created on step 1).
 
@@ -72,8 +72,8 @@ case MY_OWN_ONT:
    Edit the instance of configuration that you want to change and change the "geometry.model" parameter to the enum created on step 2. If you use other endpoint remember to change endpoint.url.generic or endpoint.url.geosparql parameters.  
 Example:
   ~~~  
-...  
-geometry.model =  MY_OWN_ONT  
-endpoint.url.generic = MY_ENDPOINT_URL  
-...  
+  ...  
+  geometry.model =  MY_OWN_ONT  
+  endpoint.url.generic = MY_ENDPOINT_URL  
+  ...  
   ~~~  
