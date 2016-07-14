@@ -57,7 +57,7 @@ Add to the switch a new case (for example):
   (Remember use the enum created on step 2 and the class created on step 1).
 
 4. Edit configuration properties file.  
-   Edit the instance of configuration that you want to change and change the "geometry.model" parameter to the enum created on step 2. If you use other endpoint remember to change endpoint.url.generic or endpoint.url.geosparql parameters.
+   Edit the instance of configuration that you want to change and change the "geometry.model" parameter to the enum created on step 2. If you use other endpoint remember to change endpoint.url.generic or endpoint.url.geosparql parameters.  
 Example:
 > ...
 > geometry.model =  MY_OWN_ONT  
