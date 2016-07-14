@@ -34,7 +34,6 @@ If you use your own geometry model and it is not available on Map4RDF, you can i
 1. Implements Map4rdfDao:  
   On package "es.upm.fi.dia.oeg.map4rdf.server.dao.impl" create a new class that implements es.upm.fi.dia.oeg.map4rdf.server.dao.impl.Map4rdfDao  
   Dao implementation example:
-
 > public class MyOwnDaoImpl implements es.upm.fi.dia.oeg.map4rdf.server.dao.Map4rdfDao{  
 >    //TODO: implements all methods (Inherited from the parent)  
 > }  
