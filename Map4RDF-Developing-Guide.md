@@ -41,7 +41,10 @@ On the same tab, in "VW Arguments" put:
 
 ![runArguments](images/developing/run_configurations_arguments.png "Run Arguments")
 
-Them click on "Run" and you have your run configurations finished for developing Map4RDF.
+Them click on "Run" and you have your run configurations finished for developing Map4RDF.  
+For see the webpage, visit the URL that appear on bottom "Development Mode" tab.
+
+![developmentModeRan](images/developing/developmentModeRan.png "Development Mode Ran")
 
 ## Implements and use your own geometry model.<a name="impMap4rdfDao"></a>  
 If you use your own geometry model and it is not available on Map4RDF, you can implement it easily.  
