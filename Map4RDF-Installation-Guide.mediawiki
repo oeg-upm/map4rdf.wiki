@@ -614,8 +614,8 @@ http://spatialreference.org/ref/epsg/23030/proj4js/
 With this URL add the next line at index.jsp (Replace URL):<br>
 <code>
 <script type="text/javascript" src="URL"></script>
-</code>
+</code><br>
 Example of reemplazed URL:
-<code>
+<br><code>
 <script type="text/javascript" src="http://spatialreference.org/ref/epsg/23030/proj4js/"></script>
 </code>
