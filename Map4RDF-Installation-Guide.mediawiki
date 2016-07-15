@@ -601,19 +601,21 @@ Example: spherical_mercator=true
 
 |}
 
-=== Add other Spatial Reference ===
+== Add other Spatial Reference ==
 If you use other Spatial Reference different to WGS84 (EPSG:4326) or ED50 (EPSG:23030) for your geometries you need to modify index.jsp and add a javascript.  
 
-Go to the webpage:  
-http://spatialreference.org/  
-Search the projection and get the proj4js script (Click on "Proj4js format").  
-Example (ETRS89, EPSG:4258):  
+Go to the webpage:<br>
+http://spatialreference.org/
+<br>
+Search the projection and get the proj4js script (Click on "Proj4js format").<br>
+Example (ETRS89, EPSG:4258):<br>
 http://spatialreference.org/ref/epsg/23030/proj4js/
-With this URL add the next line at index.jsp (Replace URL):
-~~~
+<br>
+With this URL add the next line at index.jsp (Replace URL):<br>
+<code>
 <script type="text/javascript" src="URL"></script>
-~~~
+</code>
 Example of reemplazed URL:
-~~~
+<code>
 <script type="text/javascript" src="http://spatialreference.org/ref/epsg/23030/proj4js/"></script>
-~~~
+</code>
