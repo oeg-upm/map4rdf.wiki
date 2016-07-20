@@ -1,4 +1,4 @@
-# Developing guide.
+# Development guide.
 This guide explain how to develop Map4RDF on eclipse.
 
 # Table of Contents
