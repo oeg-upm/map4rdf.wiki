@@ -8,7 +8,7 @@ This guide explain how to use the virtual machine to have a Development environm
 5. [Run GWT Dev Server](#runGWTDevServer)  
 
 ## Install Virtual Machine. <a name="installVirtualMachine"></a>  
-The firts step is download the file from:  
+The firts step is download the file from: coming soon   
 Now you can follow the next guides (depends on Virtual Host you use) to import the file:  
 VMWare: https://pubs.vmware.com/fusion-5/index.jsp?topic=%2Fcom.vmware.fusion.help.doc%2FGUID-275EF202-CF74-43BF-A9E9-351488E16030.html  
 VirtualBox: https://docs.oracle.com/cd/E26217_01/E26796/html/qs-import-vm.html  
